@@ -1,0 +1,11 @@
+[
+  { "key": "instructor_hourly", "code": "S", "label": "특급 강사", "value": 200000 },
+  { "key": "instructor_hourly", "code": "A", "label": "A급 강사", "value": 150000 },
+  { "key": "instructor_hourly", "code": "B", "label": "B급 강사", "value": 100000 },
+  { "key": "travel_per_day", "code": "capital", "label": "수도권", "value": 30000 },
+  { "key": "travel_per_day", "code": "regional", "label": "지방", "value": 100000 },
+  { "key": "travel_per_day", "code": "remote", "label": "원거리·도서", "value": 150000 },
+  { "key": "travel_per_day", "code": "none", "label": "출강 없음(공개·온라인)", "value": 0 },
+  { "key": "material_production_per_person", "code": "", "label": "1인당 교재 제작 단가", "value": 8000 },
+  { "key": "other_cost", "code": "fixed", "label": "기타 운영비(정액)", "value": 100000 }
+]

@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+/* PRD 9.1 디자인 토큰 (lib/brand.ts 와 같은 값) */
+@theme {
+  --color-kmr: #d0102f;
+  --color-kmr-dark: #a80d26;
+  --color-ink: #222222;
+  --color-sub: #666666;
+  --color-brick: #a8423f;
+  --color-beige: #f7f0ec;
+  --color-step1: #f3e9e3;
+  --color-step2: #d9c2b6;
+  --color-step3: #8c5a48;
+  --color-section: #f2f2f2;
+  --font-sans: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+}
+
+@font-face {
+  font-family: "Pretendard";
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/Pretendard-Regular.subset.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Pretendard";
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/Pretendard-SemiBold.subset.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Pretendard";
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/Pretendard-Bold.subset.woff2") format("woff2");
+}
+
+html {
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+  word-break: keep-all;
+}
+body {
+  min-height: 100vh;
+}

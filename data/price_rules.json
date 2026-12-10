@@ -1,0 +1,9 @@
+[
+  { "key": "headcount_band", "min": 1, "max": 20, "value": 1.0, "note": "20명 이하" },
+  { "key": "headcount_band", "min": 21, "max": 30, "value": 1.1, "note": "21~30명" },
+  { "key": "headcount_band", "min": 31, "max": "", "value": "", "note": "31명 이상 별도 협의 (값 비우면 협의)" },
+  { "key": "material_per_person", "value": 20000, "note": "1인당 교재비(판매)" },
+  { "key": "validity_days", "value": 30, "note": "견적 유효기간(일)" },
+  { "key": "vat_rate", "value": 0.1, "note": "부가세율" },
+  { "key": "range_width", "value": 0.1, "note": "범위 표시 폭(예비, 공개 화면 미사용)" }
+]

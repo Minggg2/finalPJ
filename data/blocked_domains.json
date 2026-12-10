@@ -1,0 +1,13 @@
+[
+  { "domain": "gmail.com", "type": "free", "note": "" },
+  { "domain": "naver.com", "type": "free", "note": "" },
+  { "domain": "daum.net", "type": "free", "note": "" },
+  { "domain": "hanmail.net", "type": "free", "note": "" },
+  { "domain": "nate.com", "type": "free", "note": "" },
+  { "domain": "kakao.com", "type": "free", "note": "" },
+  { "domain": "hotmail.com", "type": "free", "note": "" },
+  { "domain": "outlook.com", "type": "free", "note": "" },
+  { "domain": "yahoo.com", "type": "free", "note": "" },
+  { "domain": "icloud.com", "type": "free", "note": "" },
+  { "domain": "blocked-edu.example", "type": "blocked", "note": "[예시] 경쟁 교육기관 도메인 — 실제 목록으로 교체" }
+]
